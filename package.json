@@ -194,7 +194,7 @@
     "webpack": "^5.91.0",
     "webpack-bundle-analyzer": "^4.10.1",
     "webpack-cli": "^7.0.2",
-    "webpack-dev-server": "^5.2.3",
+    "webpack-dev-server": "^6.1.0",
     "webpack-merge": "^5.10.0"
   },
   "build": {
